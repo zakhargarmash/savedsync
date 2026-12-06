@@ -1,0 +1,31 @@
+name: savedsync
+description: Syncs your Telegram Saved Messages with a folder on your Windows PC.
+publish_to: none
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+  flutter: ">=3.22.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  ffi: ^2.1.0
+  path: ^1.9.0
+  path_provider: ^2.1.3
+  shared_preferences: ^2.2.3
+  window_manager: ^0.4.0
+  tray_manager: ^0.2.3
+  launch_at_startup: ^0.3.1
+  file_selector: ^1.0.3
+  qr_flutter: ^4.1.0
+  watcher: ^1.1.0
+
+dev_dependencies:
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/tray.ico
+    - assets/app_icon.png
