@@ -4,7 +4,7 @@
 
 Send photos and files to yourself in Telegram from your phone — they show up in a folder on your computer. Drop a file into another folder — it shows up in Telegram on your phone. Over Wi-Fi or mobile data, no cables, no cloud drive, no phone app to install.
 
-> Status: **v0.1 — first working build.** Star the repo to follow along.
+> Status: **in test.** Star the repo to follow along.
 
 ## Why
 
