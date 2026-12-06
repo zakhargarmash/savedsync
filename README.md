@@ -1,5 +1,7 @@
 # SavedSync
 
+![SavedSync — Telegram Saved Messages, synced with a folder on your PC](docs/banner.png)
+
 **Your Telegram Saved Messages, synced with a folder on your Windows PC.**
 
 Send photos and files to yourself in Telegram from your phone — they show up in a folder on your computer. Drop a file into another folder — it shows up in Telegram on your phone. Over Wi-Fi or mobile data, no cables, no cloud drive, no phone app to install.

@@ -1,5 +1,6 @@
 name: savedsync
 description: Syncs your Telegram Saved Messages with a folder on your Windows PC.
+repository: https://github.com/zakhargarmash/savedsync
 publish_to: none
 version: 0.1.0+1
 
